@@ -1,16 +1,29 @@
-## Hi there 👋
+# Greetings, I'm SushiMoody 🍕
 
-<!--
-**SushiMoody/SushiMoody** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Always be shipping. Data scientist.
 
-Here are some ideas to get you started:
+I'm a data scientist. Thinking in code. Writing from Da Nang.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages
+
+- Conversational English
+
+## These days
+
+- 🔨 Building a game prototype
+- 📚 Learning Elixir and OCaml
+
+## Random fact
+
+- ⚡ I own more keyboards than desks.
+
+## Interests
+
+- automation
+- distributed systems
+
+## Quick intro
+
+- 🌱 Learning Arabic and English
+- 💬 Ask me about debugging
+- 🎯 Interested in automation and distributed systems
